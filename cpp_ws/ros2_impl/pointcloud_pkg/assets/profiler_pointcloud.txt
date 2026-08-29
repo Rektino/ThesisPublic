@@ -1,0 +1,42 @@
+Image conversion duration: 0.08133ms
+Points3D msg conversion duration: 1.159ms
+PointCloud2 message setup duration: 44.8009ms
+Pointcloud iteration duration: 18.3652ms
+Publish duration: 54.6202ms
+-------------------------------------------------------------------
+Image conversion duration: 0.063608ms
+Points3D msg conversion duration: 4.18234ms
+PointCloud2 message setup duration: 44.452ms
+Pointcloud iteration duration: 47.9529ms
+Publish duration: 59.4908ms
+-------------------------------------------------------------------
+Image conversion duration: 0.041907ms
+Points3D msg conversion duration: 4.5182ms
+PointCloud2 message setup duration: 36.9108ms
+Pointcloud iteration duration: 16.3503ms
+Publish duration: 50.2879ms
+-------------------------------------------------------------------
+Image conversion duration: 0.038524ms
+Points3D msg conversion duration: 7.09023ms
+PointCloud2 message setup duration: 51.1644ms
+Pointcloud iteration duration: 48.703ms
+Publish duration: 78.8416ms
+-------------------------------------------------------------------
+Image conversion duration: 0.041631ms
+Points3D msg conversion duration: 6.33124ms
+PointCloud2 message setup duration: 49.7122ms
+Pointcloud iteration duration: 48.7326ms
+Publish duration: 82.5953ms
+-------------------------------------------------------------------
+Image conversion duration: 0.040855ms
+Points3D msg conversion duration: 6.79677ms
+PointCloud2 message setup duration: 49.1465ms
+Pointcloud iteration duration: 49.9438ms
+Publish duration: 79.3462ms
+-------------------------------------------------------------------
+Image conversion duration: 0.050145ms
+Points3D msg conversion duration: 6.35211ms
+PointCloud2 message setup duration: 44.0898ms
+Pointcloud iteration duration: 44.483ms
+Publish duration: 56.6777ms
+-------------------------------------------------------------------

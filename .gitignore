@@ -1,0 +1,77 @@
+codes/s2m2/*
+build/
+install/
+log/
+timing_files/
+weights/
+.cache
+*.pth
+*.pyc 
+#doxygen files: 
+html/
+latex/
+Doxyfile
+#trt engine file : 
+*.engine
+#standalone CMake build artifacts (rectifier)
+cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/rectification/CMakeCache.txt
+cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/rectification/CMakeFiles/
+cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/rectification/Makefile
+cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/rectification/cmake_install.cmake
+cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/rectification/compile_commands.json
+#opencode cache : 
+.opencode
+#python cache files
+__pycache__/
+#images : 
+testfiles_rectification/
+
+*.pcd
+# Prerequisites
+*.d
+#images: 
+*.png
+!figures_for_readme/*.png
+*.jpg
+*.jpeg
+*.JPG
+*.pfm
+*.jpg
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo

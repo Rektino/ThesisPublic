@@ -1,0 +1,22 @@
+s2m2_node:
+  ros__parameters:
+    engine_filepath: "/home/s3488977/thesis/alg-S2M2/weights/trt_save/S2M2_S_2464_2048_fp16.engine" # Change accordingly
+    image_topic: "/keyframe_image" #raw topic name, not compressed!
+    transport_hints: "raw"
+    absolute_pose_topic: "/keyframe_pose"
+    min_keyframe_movement: 7.0
+    max_keyframe_angular: 0.15 #rad
+    max_keyframe_dZ: 0.35 #this should be low so that stereo works properly.  
+    occlusion_threshold: 0.5
+    confidence_threshold: 0.1
+    time_profiling_dirpath: "/home/s3488977/thesis/cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/assets/" # Change accordingly
+    rectified_images_dirpath: "/home/s3488977/thesis/cpp_ws/ros2_impl/s2m2_inference_cpp_pkg/assets/" # Change accordingly
+    scale_factor: 1.0 # not used when we split the image to 4 patches. 
+    model_input_height: 2048 
+    model_input_width:  2464
+    save_disparity: false  
+    save_rectified_images: false
+    save_original_images: false
+    visualize_disparity: false
+    use_sim_time: false
+

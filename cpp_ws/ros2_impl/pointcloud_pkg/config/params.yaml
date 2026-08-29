@@ -1,0 +1,6 @@
+pointcloud_generator:
+  ros__parameters:
+    pointcloud_topic_name: 'stereo/pointcloud'
+    time_profiling_dirpath: "/home/s3488977/thesis/cpp_ws/ros2_impl/pointcloud_pkg/assets/" # Change accordingly
+    use_sim_time: false
+    save_pcl: true 
