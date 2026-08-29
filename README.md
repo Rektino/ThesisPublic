@@ -1,4 +1,4 @@
-# Near real-time 3D stereo reconstruction from drone imagery and SLAM pose estimations. - Branch : ros2_impl
+# Near real-time 3D stereo reconstruction from drone imagery and SLAM pose estimations.
 
 An end-to-end stereo vision pipeline that receives sequences of monocular drone images + pose data and produces 3D depth maps in very low latency. 
 
