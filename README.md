@@ -91,11 +91,8 @@ Follow the guide on [S2M2 github](https://github.com/junhong-3dv/s2m2)
 
 1. Once ONNX file is exported, follow again the guide on [S2M2 github](https://github.com/junhong-3dv/s2m2) for the TensorRT exporting. Use -fp16 as precision and the image sizes accordingly. Once it's done, exit the conda environment.
 [**WARNING**] **Make sure to export the model with tenosr dimensions on multiples of 32. Based on the original image dimensions, a padding may occur in the images(included within the code), so take into account the final dimensions of the images before exporting the tensorRT engine.**
-1. The sample images and weights are not included in the branch to save size. Therefore, select the 4 images from M13_2018 dataset that you want to test, and adjust the paths stated under:
- **ros2_impl/cpp_ws/s2m2_inference_cpp_pkg/config/params.yaml**
-You can use the 4 images I used (which produce 3 stereo pairs), for convenience of the next steps.
 
-1. Edit the camera parameters from within the file : **cpp_ws\ros2_impl\s2m2_inference_cpp_pkg\include\cam_params_rosbag.hpp**. By default, these are set based on the M13_2018 dataset based on Pix4D's auto-calibration for the intrinsics. 
+1. Edit the camera parameters from within the file : **cpp_ws\ros2_impl\s2m2_inference_cpp_pkg\include\cam_params_rosbag.hpp**. 
 2. Adjust further any desired ROS parameters of the application on s2m2_inference_cpp_pkg/config/params.yaml and under pointcloud_pkg/config/params.yaml .
 3.   Build :
   ```
